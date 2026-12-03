@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/tanishksrivastava0110-arch/Leetcode07/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/tanishksrivastava0110-arch/Leetcode07/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/tanishksrivastava0110-arch/Leetcode07/tree/master/0486-predict-the-winner) |
+| [0746-min-cost-climbing-stairs](https://github.com/tanishksrivastava0110-arch/Leetcode07/tree/master/0746-min-cost-climbing-stairs) |
 | [1202-smallest-string-with-swaps](https://github.com/tanishksrivastava0110-arch/Leetcode07/tree/master/1202-smallest-string-with-swaps) |
 | [1260-shift-2d-grid](https://github.com/tanishksrivastava0110-arch/Leetcode07/tree/master/1260-shift-2d-grid) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/tanishksrivastava0110-arch/Leetcode07/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/tanishksrivastava0110-arch/Leetcode07/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0338-counting-bits](https://github.com/tanishksrivastava0110-arch/Leetcode07/tree/master/0338-counting-bits) |
 | [0486-predict-the-winner](https://github.com/tanishksrivastava0110-arch/Leetcode07/tree/master/0486-predict-the-winner) |
+| [0746-min-cost-climbing-stairs](https://github.com/tanishksrivastava0110-arch/Leetcode07/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/tanishksrivastava0110-arch/Leetcode07/tree/master/1137-n-th-tribonacci-number) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/tanishksrivastava0110-arch/Leetcode07/tree/master/3700-number-of-zigzag-arrays-ii) |
 ## Math
